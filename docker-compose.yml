@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  product-service:
+    build: ./product-service
+    ports:
+      - "8083:8083"
+  
+  inventory-service:
+    build: ./inventory-service
+    ports:
+      - "8084:8084"
